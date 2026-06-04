@@ -44,7 +44,8 @@ int main()
         while (getline(infile, baris)) {
             cout << baris << endl;
         }
-        
+        //menutup file ika telah selesai
+        infile.close();
     }
 
 
