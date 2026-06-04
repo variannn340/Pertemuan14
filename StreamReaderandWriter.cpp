@@ -38,8 +38,14 @@ int main()
 
     cout << endl << ">=Membuka dan membaca file" << endl;
     //kondisi jika file ada
-    if (infile.is_open)
-
+    if (infile.is_open())
+    {
+        //perulangan unyuk memunculkan setiap baris
+        while (getline(infile, baris)) {
+            cout << baris << endl;
+        }
+        
+    }
 
 
 }
