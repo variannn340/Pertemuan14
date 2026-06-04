@@ -47,6 +47,8 @@ int main()
         //menutup file ika telah selesai
         infile.close();
     }
-
+    //kondisi ika file tidak ada
+    else cout << "Unable to open this file";
+    return 0;
 
 }
