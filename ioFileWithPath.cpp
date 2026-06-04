@@ -1,5 +1,6 @@
 #include <iostream>
 #include <fstream>
+#include <string>
 using namespace std;
 
 int main ()
@@ -14,7 +15,7 @@ int main ()
 
     cout << ">= Menulis file, \'q\' untuk keluar" << endl;
 
-    while(true)
+    while (true)
     {
         cout << "- ";
         getline(cin, baris);
@@ -25,4 +26,18 @@ int main ()
 
     ifstream infile;
 
+    infile.open(NameFile + ".txt", ios::in);
+
+    cout << endl << ">= Membuka dan membaca file" << endl;
+
+    if (infile.is_open())
+    {
+        while(getline(infile, baris))
+        {
+            cout << baris << endl;
+        }
+        infile.close();
+    }
+    else cout << "Unable to open this file";
+    return 0;
 }
